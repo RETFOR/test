@@ -1,0 +1,65 @@
+html{font-size:clamp(8px,.5208vw,10px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff8e7;color:#1d2b22;font:400 2.6rem/1.4 Nunito,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+a{text-decoration:none;color:inherit}
+h1,h2,h3,.logo,footer b{font-family:'Wendy One',sans-serif;font-weight:400;line-height:1.15}
+h1{font-size:7.2rem;color:#123d27}
+h2{font-size:5.2rem;color:#123d27}
+header{background:#123d27;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2rem;padding:2.8rem 9.6rem}
+.logo{background:#ffed29;color:#123d27;font-size:4rem;padding:1.4rem 1.6rem;border-radius:1.2rem}
+nav{display:flex;flex-wrap:wrap;gap:1.6rem}
+nav a{font:600 3rem/1.15 Fredoka,sans-serif;color:#fff;padding:2rem 4.4rem;border-radius:10rem}
+nav a.on{background:#f28c28}
+main{width:100%;max-width:192rem;margin:0 auto;padding:6.4rem 9.6rem;flex:1}
+footer{background:#123d27;color:#fff8e7;text-align:center;padding:2.6rem 2rem;font-size:2.4rem}
+footer b{display:block;color:#ffed29;font-size:3.6rem;margin-bottom:1.6rem}
+img{display:block;width:100%;object-fit:cover}
+.btn{display:inline-block;border:0;cursor:pointer;background:#ffed29;color:#1d2b22;font:600 3.2rem/1.15 Fredoka,sans-serif;padding:2rem 4.4rem;border-radius:10rem}
+.btn.dark{background:#123d27;color:#fff}.btn.orange{background:#f28c28;color:#fff}.btn.white{background:#fff;color:#123d27}
+.hero{display:grid;grid-template-columns:70rem 1fr;gap:6.4rem;align-items:center;background:#2e6b40;border-radius:4rem;padding:4.8rem;color:#fff8e7;font-size:3rem}
+.hero small{color:#ffed29;font-weight:800;font-size:2.4rem}
+.hero h1{color:#fff;font-size:8rem;margin:2.4rem 0}
+.hero p{margin-bottom:2.4rem}
+.hero img{height:56rem;border-radius:3.2rem}
+.title{margin:7.2rem 0 5rem}
+.grid{display:grid;gap:3.2rem}
+.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}
+.cat{background:#ffed29;border-radius:3.2rem;padding:1.6rem;text-align:center;font-size:2.2rem}
+.cat img{height:30rem;border-radius:2.2rem}
+.cat h3{font-size:4.8rem;color:#123d27;margin:1.2rem 0}
+.card{background:#fff;border-radius:3.2rem;padding:1.6rem}
+.card img{height:26rem;border-radius:2.2rem}
+.c3 .card img{height:33rem}
+.card span{display:inline-block;background:#f28c28;color:#fff;border-radius:10rem;padding:.6rem 1.8rem;font:800 1.8rem Nunito,sans-serif;margin:1.4rem 0;text-transform:uppercase}
+.card h3{font-size:3.2rem;margin-bottom:1.4rem}
+.card em{display:block;font-style:normal;color:#2e6b40;font-size:2rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3.2rem;margin-top:7.2rem}
+.panel{border-radius:3.2rem;padding:4.8rem;font-size:3.4rem;color:#fff;background:#f28c28}
+.panel h2{color:#fff;margin-bottom:1.6rem}
+.panel p{margin-bottom:2.4rem}
+.panel.green{background:#123d27}.panel.green h2{color:#ffed29}
+.lead{font-size:3rem;margin:4rem 0}
+.center{text-align:center}.center>*{margin-bottom:4rem}
+.center .more,.more{text-align:center;margin-top:4rem}
+.detail{display:grid;grid-template-columns:76rem 1fr;gap:6.4rem;margin-top:4rem;align-items:start}
+.detail img{height:60rem;border-radius:3.2rem}
+.box{background:#fff;border-radius:3.2rem;padding:3.6rem;margin-bottom:2.4rem}
+.box h3{color:#2e6b40;font-size:3.6rem;margin-bottom:1rem}
+.box.yellow{background:#ffed29;margin-top:2.4rem}.box.yellow h3{color:#123d27}
+.box li{list-style:none}
+.latin{color:#2e6b40;font-size:3.2rem;margin:2.4rem 0}
+.photo{max-width:72rem;height:42rem;margin-left:auto;margin-right:auto;border-radius:3.2rem}
+.opts{display:flex;justify-content:center;flex-wrap:wrap;gap:2.4rem}
+.flash{display:block;background:#2e6b40;padding:1.6rem;border-radius:3.2rem}
+.flash img{height:32rem;border-radius:2.2rem}
+.answer{max-width:90rem;margin-left:auto;margin-right:auto;background:#2e6b40;color:#fff;border-radius:3.2rem;padding:6.4rem}
+.answer h2{color:#ffed29;font-size:8rem;margin-bottom:2.4rem}
+@media (max-width:900px){
+  html{font-size:6px}
+  header,main{padding-left:4rem;padding-right:4rem}
+  nav{gap:0}nav a{padding:1.6rem 2.4rem}
+  .hero,.detail,.two,.c3{grid-template-columns:1fr}
+  .c4{grid-template-columns:1fr 1fr}
+  .hero img,.detail img{height:auto;aspect-ratio:4/3}
+}
+@media (max-width:480px){.c4{grid-template-columns:1fr}}
